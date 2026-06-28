@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>1066239017597-va5im5mvklv9j2agt42jpm6kobo1qm47.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.1066239017597-va5im5mvklv9j2agt42jpm6kobo1qm47</string>
+	<key>ANDROID_CLIENT_ID</key>
+	<string>1066239017597-b87tkcng8mvcgioqjjeuuj7ig9gnv3os.apps.googleusercontent.com</string>
+	<key>API_KEY</key>
+	<string>AIzaSyBqlYkE2gb-M5pZA9M9eYXqRs1xbK9KqXc</string>
+	<key>GCM_SENDER_ID</key>
+	<string>1066239017597</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.toyvala</string>
+	<key>PROJECT_ID</key>
+	<string>toyvala-15fa2</string>
+	<key>STORAGE_BUCKET</key>
+	<string>toyvala-15fa2.appspot.com</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:1066239017597:ios:aa7b31746308de0ef9e714</string>
+</dict>
+</plist>
